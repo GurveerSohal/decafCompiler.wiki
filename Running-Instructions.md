@@ -1,4 +1,4 @@
-# Run it
+# Run It
 
 Do the following:
 
